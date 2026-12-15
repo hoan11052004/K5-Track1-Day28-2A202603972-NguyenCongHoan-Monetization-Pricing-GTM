@@ -92,17 +92,17 @@ flowchart LR
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Họ và tên: Nguyễn Công Hoàn
+- Mã học viên: 2A202603972
+- Lớp: K5 · Track 1
+- Bài đã chọn: A · Trợ lý tư vấn buổi tối
+- Link Google Sheet (quyền xem): Không dùng Google Sheets
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Giám đốc trung tâm tiếng Anh trả 5.800 đồng cho mỗi hội thoại trợ lý tự giải quyết.
+- Dòng 2 · Mỗi đơn vị có lãi không: Mỗi cuộc tự giải quyết tốn khoảng 1.821 đồng, cho biên lãi gộp 68,6% ở giá đề xuất.
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Người sáng lập bán trực tiếp bằng demo hộp thư ca tối và đối soát 2.100 cuộc tính phí trong tháng mẫu.
 
 | Phần | Ở đâu |
 |---|---|
@@ -112,12 +112,15 @@ flowchart LR
 | AI log | [`ngay-28/AI_SUPPORT_LOG.md`](ngay-28/AI_SUPPORT_LOG.md) |
 
 ## 2. Test người lạ
+- Người đọc: Nguyễn Quang Thành
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Có 
 
-Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
-
-- Người đọc: <!-- Điền: tên hoặc "bạn cùng lớp" -->
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
+| Câu hỏi | Câu trả lời  |
+|---|---|
+| Bán gì, cho ai, tính tiền theo đơn vị nào? | Giám đốc trung tâm tiếng Anh mua trợ lý tư vấn tuyển sinh. Trung tâm trả 5.800 đồng cho mỗi hội thoại AI tự giải quyết xong. |
+| Mỗi hội thoại có lãi bao nhiêu? | Giá bán 5.800 đồng trừ chi phí khoảng 1.821 đồng còn khoảng 3.979 đồng lãi gộp, tương đương 68,6%. |
+| Gặp người mua ở đâu, vì sao chọn kênh đó? | Người sáng lập gặp trực tiếp giám đốc trung tâm để demo một ca tư vấn trên Zalo OA. Chi phí chốt một trung tâm là 25 triệu đồng theo đề, trong khi ngân sách thu hút khách trong 12 tháng gấp 4,01 lần số đó. |
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| <!-- Điền --> | |
+| Nếu phụ huynh hỏi lại cùng vấn đề sau 12 giờ thì cuộc đầu có bị tính phí không? | Mục 2 của One-Pager đã nêu rõ điều kiện đối soát 24 giờ. Cuộc mở lại sau 12 giờ bị loại khỏi hóa đơn. |
