@@ -92,17 +92,17 @@ flowchart LR
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: Nguyễn Công Hoan
-- Mã học viên: 2A202603972
-- Lớp: K5 · Track 1
-- Bài đã chọn: A · Trợ lý tư vấn buổi tối
-- Link Google Sheet (quyền xem): Không dùng Google Sheets
+- Họ và tên: <!-- Điền -->
+- Mã học viên: <!-- Điền -->
+- Lớp: <!-- Điền -->
+- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
+- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: Giám đốc trung tâm tiếng Anh trả 5.800 đồng cho mỗi hội thoại trợ lý tự giải quyết.
-- Dòng 2 · Mỗi đơn vị có lãi không: Mỗi cuộc tự giải quyết tốn khoảng 1.821 đồng, cho biên lãi gộp 68,6% ở giá đề xuất.
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Người sáng lập bán trực tiếp bằng demo hộp thư ca tối và đối soát 2.100 cuộc tính phí trong tháng mẫu.
+- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
+- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
 
 | Phần | Ở đâu |
 |---|---|
@@ -113,7 +113,7 @@ flowchart LR
 
 ## 2. Test người lạ
 
-**Trạng thái: chờ phản hồi của người đọc.** Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
+Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
 - Người đọc: <!-- Điền: tên hoặc "bạn cùng lớp" -->
 - Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->

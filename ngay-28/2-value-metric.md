@@ -1,25 +1,31 @@
-# Trạm 2 · Đếm cái gì
+# Trạm 2 · Đếm cái gì (ô 2)
+
+Cách làm: [docs/04](../docs/04-tram-2-dem-cai-gi.md). Giữ nguyên các tiêu đề `##`, cột đầu của bảng và chữ trước dấu `:`.
 
 ## Chấm hai trục
 
-| Trục | Mức | Bằng chứng |
+Theo thực tế hôm nay, không theo kế hoạch.
+
+| Trục | Mức (Thấp / Trung bình / Cao) | Bằng chứng (eval Day 21, log, …) |
 |---|---|---|
-| Attribution | Cao cho việc giải quyết hội thoại | Đề A tách 2.100 cuộc tự xử lý khỏi 900 cuộc chuyển người. Trong pilot, trung tâm sẽ đối soát mã hội thoại với sự kiện đóng, mở lại và bàn giao. 180 lịch học thử chưa cho biết bao nhiêu đăng ký là nhờ riêng AI. |
-| Autonomy | Trung bình | Theo tình huống, AI xử lý trọn 70% cuộc tư vấn. 30% còn lại vẫn cần tư vấn viên, kể cả khi phụ huynh chủ động yêu cầu gặp người. |
+| Attribution: đo được việc xong là nhờ AI không? | <!-- TODO --> | <!-- TODO --> |
+| Autonomy: AI tự làm từ đầu tới cuối, hay cần người? | <!-- TODO --> | <!-- TODO --> |
 
 ## Hai sản phẩm thật để so
 
+Mở link, tự xem trang giá, rồi mới ghi. AI hay bịa giá của sản phẩm khác. Ngày tra ghi dạng dd/mm/yyyy.
+
 | Sản phẩm | Làm việc gì giống bạn | Đơn vị đếm | Giá | Link trang giá | Ngày tra |
 |---|---|---|---|---|---|
-| Intercom Fin | Tự giải quyết yêu cầu trong hội thoại hỗ trợ | Outcome, tối đa một lần mỗi hội thoại | 0,99 USD/outcome, có cam kết tối thiểu khi dùng với helpdesk sẵn có | [Intercom](https://www.intercom.com/pricing) | 15/12/2026 |
-| Salesforce Agentforce | Agent trò chuyện trực tiếp với khách | Hội thoại theo phương án Conversations | 2 USD/hội thoại | [Salesforce](https://www.salesforce.com/agentforce/pricing/) | 15/12/2026 |
+| <!-- TODO --> | | | | | |
+| <!-- TODO --> | | | | | |
 
 ## Decision Note (3 câu)
 
-1. Đơn vị chọn: Outcome, tính tiền một hội thoại AI tự giải quyết sau cửa sổ đối soát 24 giờ.
-2. Attribution và autonomy, bằng chứng: Việc đóng ca có attribution cao nhờ mã đối soát, còn autonomy ở mức trung bình vì 900 trong 3.000 cuộc cần người tiếp quản.
-3. Lệch khỏi gợi ý của ma trận, lý do thị trường: Chỉ tính kết quả ở phần tự xử lý vì trung tâm có thể kiểm tra từng mã như cách Fin đối soát, còn đăng ký khóa học phụ thuộc cả người tư vấn và buổi học thử.
+1. Đơn vị chọn: <!-- TODO: Seat / Usage / Outcome / Hybrid, và đếm đúng cái gì -->
+2. Attribution và autonomy, bằng chứng: <!-- TODO: ở mức nào, bằng chứng gì -->
+3. Lệch khỏi gợi ý của ma trận, lý do thị trường: <!-- TODO: lệch thì vì sao (như BIVA vẫn bán theo phút); không lệch thì nói vì sao -->
 
 ## Nếu chọn hybrid
 
-- Phần nền cố định mua được: Không chọn hybrid.
+- Phần nền cố định mua được: <!-- TODO: số ghế, hạn mức, cam kết. Không chọn hybrid thì ghi "Không chọn hybrid" -->
